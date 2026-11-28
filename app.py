@@ -10,7 +10,7 @@ def home():
             <title>Cloud DevOps CI/CD Project</title>
         </head>
         <body style="font-family: Arial; text-align: center; padding: 50px;">
-            <h1>Welcome to My Cloud DevOps Project!</h1>
+            <h1>Welcome to my Cloud DevOps Project!</h1>
             <h2>Application Successfully Deployed</h2>
             <p>Powered by Python Flask, Docker and AWS EC2.</p>
             <p>Automated using GitHub Actions CI/CD Pipeline.</p>
